@@ -24,7 +24,7 @@ const projectsData = [
       { name: "python-dotenv", url: "https://pypi.org/project/python-dotenv/" }
     ],
     github: "https://github.com/anshtayade132-commits/Face-Recognition-System",
-    image: "assets/images/face-recognition.svg",
+    image: "assets/images/face-recognition.svg?v=2.3",
     hasDemo: false,
     featured: true,
     highlights: [

@@ -206,7 +206,7 @@
         <!-- Row 4: Phone -->
         <g transform="translate(12, 88)">
           <text x="0" y="0" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="10">PHONE:</text>
-          <text x="196" y="0" text-anchor="end" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="10">7821851091</text>
+          <text x="196" y="0" text-anchor="end" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="10">7821xxxxxx</text>
           <line x1="0" y1="8" x2="196" y2="8" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1"/>
         </g>
 
