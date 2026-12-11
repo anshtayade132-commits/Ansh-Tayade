@@ -13,12 +13,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="assets/css/variables.css?v=2.3">
-  <link rel="stylesheet" href="assets/css/main.css?v=2.3">
-  <link rel="stylesheet" href="assets/css/galaxy.css?v=2.3">
-  <link rel="stylesheet" href="assets/css/components.css?v=2.3">
-  <link rel="stylesheet" href="assets/css/cursor.css?v=2.3">
-  <link rel="stylesheet" href="assets/css/animations.css?v=2.3">
+  <link rel="stylesheet" href="assets/css/variables.css?v=2.4">
+  <link rel="stylesheet" href="assets/css/main.css?v=2.4">
+  <link rel="stylesheet" href="assets/css/galaxy.css?v=2.4">
+  <link rel="stylesheet" href="assets/css/components.css?v=2.4">
+  <link rel="stylesheet" href="assets/css/cursor.css?v=2.4">
+  <link rel="stylesheet" href="assets/css/animations.css?v=2.4">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌌</text></svg>">
 </head>
@@ -169,13 +169,102 @@
             Featured Projects
           </h2>
           <p style="color: var(--text-secondary); font-size: 1.1rem; margin-top: 0.5rem;">
-            Personally engineered software applications built with Python and APIs.
+            Business analytics case studies, interactive dashboards, SQL analytics, and Python software applications.
           </p>
+          <div id="project-filters" class="project-filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="project-filter-btn active" data-filter="all">All Projects (7)</button>
+            <button type="button" class="project-filter-btn" data-filter="ba">Business Analytics (4)</button>
+            <button type="button" class="project-filter-btn" data-filter="dev">Python &amp; AI (3)</button>
+          </div>
         </div>
 
         <!-- Rendered with instant static HTML and progressive enhancement -->
         <div id="projects-container" class="projects-container">
-          <!-- 1. Face Recognition System -->
+          <!-- 1. Food Delivery Cancellation BA Case Study -->
+          <article class="clean-project-card" data-id="food-delivery-cancellation-ba" data-category="ba">
+            <a href="projects/food-delivery-cancellation/" target="_blank" rel="noopener noreferrer" class="project-shot-wrapper" title="Open Food Delivery Cancellation BA Case Study">
+              <img src="assets/images/ba-food-delivery.svg?v=2.4" alt="Food Delivery Cancellation BA Case Study" loading="lazy">
+            </a>
+            <div class="project-meta-box">
+              <span class="project-badge-tag">Business Analysis &amp; BRD</span>
+              <h3 class="project-heading">
+                <a href="projects/food-delivery-cancellation/" target="_blank" rel="noopener noreferrer" class="project-title-link" title="Open Food Delivery Cancellation BA Case Study">
+                  Food Delivery Cancellation BA Case Study
+                  <svg class="inline-link-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </h3>
+              <p class="project-summary">End-to-end business case for QuickBite targeting a reduction in post-payment order cancellations from 11% to 7.5% in six months (INR 26.75M annual benefit, ~5-month payback). Includes BRD, user stories with Given/When/Then criteria, RACI, AS-IS/TO-BE swimlane flows, and KPI roadmap.</p>
+              <div class="project-actions">
+                <a href="projects/food-delivery-cancellation/" target="_blank" rel="noopener noreferrer" class="btn-live-primary">View Case Study ↗</a>
+                <a href="https://github.com/anshtayade132-commits/food-delivery-cancellation-ba-case-study" target="_blank" rel="noopener noreferrer" class="btn-resume-white" style="display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; padding: 0.6rem 1.4rem; font-size: 0.9rem;">View Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. E-Commerce SQL Case Study (ShopKart) -->
+          <article class="clean-project-card" data-id="sql-case-study-ecommerce-analytics" data-category="ba">
+            <a href="projects/sql-case-study-ecommerce-analytics/" target="_blank" rel="noopener noreferrer" class="project-shot-wrapper" title="Open E-Commerce SQL Case Study (ShopKart)">
+              <img src="assets/images/ba-sql-ecommerce.svg?v=2.4" alt="E-Commerce SQL Case Study (ShopKart)" loading="lazy">
+            </a>
+            <div class="project-meta-box">
+              <span class="project-badge-tag">SQL Analytics &amp; Unit Economics</span>
+              <h3 class="project-heading">
+                <a href="projects/sql-case-study-ecommerce-analytics/" target="_blank" rel="noopener noreferrer" class="project-title-link" title="Open E-Commerce SQL Case Study (ShopKart)">
+                  E-Commerce SQL Case Study (ShopKart)
+                  <svg class="inline-link-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </h3>
+              <p class="project-summary">18 progressive business questions answered in SQL on a reproducible 6-table e-commerce SQLite database (6,000 customers, 7,749 orders, INR 15.5M revenue). Covers cohort retention, RFM segmentation, Pareto deciles, CAC/ROAS unit economics, and market basket lift.</p>
+              <div class="project-actions">
+                <a href="projects/sql-case-study-ecommerce-analytics/" target="_blank" rel="noopener noreferrer" class="btn-live-primary">Open SQL Report ↗</a>
+                <a href="https://github.com/anshtayade132-commits/sql-case-study-ecommerce-analytics" target="_blank" rel="noopener noreferrer" class="btn-resume-white" style="display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; padding: 0.6rem 1.4rem; font-size: 0.9rem;">View Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. ShopKart Sales Performance Dashboard -->
+          <article class="clean-project-card" data-id="sales-performance-dashboard" data-category="ba">
+            <a href="projects/sales-performance-dashboard/" target="_blank" rel="noopener noreferrer" class="project-shot-wrapper" title="Open ShopKart Sales Performance Dashboard">
+              <img src="assets/images/ba-sales-dashboard.svg?v=2.4" alt="ShopKart Sales Performance Dashboard" loading="lazy">
+            </a>
+            <div class="project-meta-box">
+              <span class="project-badge-tag">Interactive BI Dashboard</span>
+              <h3 class="project-heading">
+                <a href="projects/sales-performance-dashboard/" target="_blank" rel="noopener noreferrer" class="project-title-link" title="Open ShopKart Sales Performance Dashboard">
+                  ShopKart Sales Performance Dashboard
+                  <svg class="inline-link-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </h3>
+              <p class="project-summary">Interactive sales and profitability dashboard analysing INR 15.5M in revenue (+74% YoY in 2025), category margin erosion from Fashion returns (17%), regional mix, and Q4 seasonality. Built with Chart.js, SQLite exports, and Tableau/Power BI guides.</p>
+              <div class="project-actions">
+                <a href="projects/sales-performance-dashboard/" target="_blank" rel="noopener noreferrer" class="btn-live-primary">Open Live Dashboard ↗</a>
+                <a href="https://github.com/anshtayade132-commits/sales-performance-dashboard" target="_blank" rel="noopener noreferrer" class="btn-resume-white" style="display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; padding: 0.6rem 1.4rem; font-size: 0.9rem;">View Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Telecom Customer Churn Analysis -->
+          <article class="clean-project-card" data-id="customer-churn-analysis" data-category="ba">
+            <a href="projects/customer-churn-analysis/" target="_blank" rel="noopener noreferrer" class="project-shot-wrapper" title="Open Telecom Customer Churn Analysis">
+              <img src="assets/images/ba-customer-churn.svg?v=2.4" alt="Telecom Customer Churn Analysis" loading="lazy">
+            </a>
+            <div class="project-meta-box">
+              <span class="project-badge-tag">Predictive Analytics &amp; Retention ROI</span>
+              <h3 class="project-heading">
+                <a href="projects/customer-churn-analysis/" target="_blank" rel="noopener noreferrer" class="project-title-link" title="Open Telecom Customer Churn Analysis">
+                  Telecom Customer Churn Analysis
+                  <svg class="inline-link-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </h3>
+              <p class="project-summary">End-to-end telecom churn analysis quantifying $1.75M annual revenue at risk across 7,043 customers. Combines segment heatmaps, logistic regression (0.876 ROC-AUC), risk-tier scoring, and conservative financial ROI modelling for retention campaigns.</p>
+              <div class="project-actions">
+                <a href="projects/customer-churn-analysis/" target="_blank" rel="noopener noreferrer" class="btn-live-primary">Open Analysis Report ↗</a>
+                <a href="https://github.com/anshtayade132-commits/customer-churn-analysis" target="_blank" rel="noopener noreferrer" class="btn-resume-white" style="display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; padding: 0.6rem 1.4rem; font-size: 0.9rem;">View Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Face Recognition System -->
           <article class="clean-project-card" data-id="face-recognition-system">
             <a href="https://github.com/anshtayade132-commits/Face-Recognition-System" target="_blank" rel="noopener noreferrer" class="project-shot-wrapper" title="Open Face Recognition System repository on GitHub">
               <img src="assets/images/face-recognition.svg?v=2.3" alt="Face Recognition System" loading="lazy">
@@ -404,8 +493,10 @@
         <div>
           <h4 class="footer-col-title">Featured Projects</h4>
           <ul class="footer-links-list">
-            <li><a href="https://github.com/anshtayade132-commits" target="_blank" rel="noopener noreferrer" class="footer-link">Carax Voice Assistant ↗</a></li>
-            <li><a href="https://github.com/anshtayade132-commits/weather-app" target="_blank" rel="noopener noreferrer" class="footer-link">Weather Desktop App ↗</a></li>
+            <li><a href="projects/food-delivery-cancellation/" target="_blank" rel="noopener noreferrer" class="footer-link">Food Delivery BA Case Study ↗</a></li>
+            <li><a href="projects/sql-case-study-ecommerce-analytics/" target="_blank" rel="noopener noreferrer" class="footer-link">E-Commerce SQL Case Study ↗</a></li>
+            <li><a href="projects/sales-performance-dashboard/" target="_blank" rel="noopener noreferrer" class="footer-link">Sales Performance Dashboard ↗</a></li>
+            <li><a href="projects/customer-churn-analysis/" target="_blank" rel="noopener noreferrer" class="footer-link">Customer Churn Analysis ↗</a></li>
             <li><a href="https://github.com/anshtayade132-commits?tab=repositories" target="_blank" rel="noopener noreferrer" class="footer-link">All GitHub Repositories ↗</a></li>
           </ul>
         </div>
@@ -525,13 +616,13 @@
 
   <!-- Scripts with cache-busting -->
   <script src="assets/js/three.min.js"></script>
-  <script src="assets/js/earth3d.js?v=2.3"></script>
-  <script src="assets/js/galaxy.js?v=2.3"></script>
-  <script src="assets/js/projectsData.js?v=2.3"></script>
-  <script src="assets/js/projects.js?v=2.3"></script>
-  <script src="assets/js/theme.js?v=2.3"></script>
-  <script src="assets/js/cursor.js?v=2.3"></script>
-  <script src="assets/js/audio.js?v=2.3"></script>
-  <script src="assets/js/main.js?v=2.3"></script>
+  <script src="assets/js/earth3d.js?v=2.4"></script>
+  <script src="assets/js/galaxy.js?v=2.4"></script>
+  <script src="assets/js/projectsData.js?v=2.4"></script>
+  <script src="assets/js/projects.js?v=2.4"></script>
+  <script src="assets/js/theme.js?v=2.4"></script>
+  <script src="assets/js/cursor.js?v=2.4"></script>
+  <script src="assets/js/audio.js?v=2.4"></script>
+  <script src="assets/js/main.js?v=2.4"></script>
 </body>
 </html>

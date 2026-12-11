@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickBite Order Cancellation Reduction — Business Analysis Case Study | Ansh Tayade</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --surface-2: #162036;
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.45rem);
+      line-height: 1.2;
+      margin: 0.75rem 0 0.75rem;
+      color: #fff;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.5rem;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.65rem 1.15rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: #04101d;
+    }
+    .btn-secondary {
+      background: var(--surface-2);
+      color: #fff;
+      border: 1px solid var(--border);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem 1.25rem;
+    }
+    .stat b {
+      display: block;
+      font-size: 1.45rem;
+      color: #fff;
+      margin-bottom: 0.2rem;
+    }
+    .stat span {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .card h2 {
+      margin-top: 0;
+      color: #fff;
+      font-size: 1.25rem;
+    }
+    .card ul, .card ol {
+      margin: 0.5rem 0 0;
+      padding-left: 1.25rem;
+    }
+    .card li { margin-bottom: 0.45rem; }
+    .diagrams {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    figure {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #fff;
+    }
+    figcaption {
+      padding: 0.85rem 1.15rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    .note {
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-left: 3px solid var(--accent);
+      padding: 0.65rem 1rem;
+      background: rgba(56, 189, 248, 0.06);
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 1.5rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="back-link" href="../../#projects">&larr; Back to Ansh Tayade Portfolio</a>
+      <a class="back-link" href="https://github.com/anshtayade132-commits/food-delivery-cancellation-ba-case-study" target="_blank" rel="noopener noreferrer">View Repository on GitHub &nearr;</a>
+    </div>
+
+    <span class="badge">End-to-End Business Analysis Case Study</span>
+    <h1>Reducing Order Cancellations at QuickBite</h1>
+    <p class="subtitle">A complete business analysis package covering problem framing, stakeholder &amp; RACI analysis, AS-IS / TO-BE process flows, Business Requirements Document (BRD), user stories with acceptance criteria, KPIs, cost-benefit business case, roadmap, and risk register.</p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="docs/01_Business_Requirements_Document.pdf" target="_blank" rel="noopener noreferrer">Open BRD (PDF) &nearr;</a>
+      <a class="btn btn-primary" href="docs/02_User_Stories_and_Acceptance_Criteria.pdf" target="_blank" rel="noopener noreferrer">Open User Stories &amp; Acceptance Criteria (PDF) &nearr;</a>
+      <a class="btn btn-secondary" href="https://github.com/anshtayade132-commits/food-delivery-cancellation-ba-case-study" target="_blank" rel="noopener noreferrer">GitHub Source &nearr;</a>
+    </div>
+
+    <div class="note">
+      <strong>Note:</strong> QuickBite is a fictional food delivery company and all figures are illustrative assumptions designed to demonstrate structured business analysis methodology and reasoning.
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>11% &rarr; 7.5%</b><span>Target cancellation rate in 6 months</span></div>
+      <div class="stat"><b>~55,000 / mo</b><span>Baseline post-payment cancellations</span></div>
+      <div class="stat"><b>INR 26.75M / yr</b><span>Estimated steady-state annual benefit</span></div>
+      <div class="stat"><b>~5 months</b><span>Estimated payback against INR 9M cost</span></div>
+    </div>
+
+    <div class="card">
+      <h2>Problem &amp; Root Causes</h2>
+      <p>About 11% of QuickBite's 500,000 monthly orders (~55,000 orders/month) are cancelled after payment, costing commission revenue, support effort, and customer trust. Baseline root causes:</p>
+      <ul>
+        <li><strong>Restaurant-side issues (38%):</strong> out-of-stock items and delayed or missed order acceptance.</li>
+        <li><strong>Customer cancellations from slipping ETAs (30%):</strong> inaccurate delivery promises and lack of proactive updates.</li>
+        <li><strong>Rider unavailability (27%):</strong> late assignment and manual re-dispatch delays.</li>
+        <li><strong>Payment or system failures (5%).</strong></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Recommended Solution</h2>
+      <ol>
+        <li>Real-time menu availability sync and a pre-payment cart recheck.</li>
+        <li>90-second restaurant acceptance SLA with automatic escalation or rerouting.</li>
+        <li>Rider pre-assignment during food preparation and automated re-dispatch with surge incentives.</li>
+        <li>Dynamic ETA calculation, proactive delay notifications, and a 2-minute free-cancel window.</li>
+        <li>Mandatory structured cancellation reason codes and an operations monitoring dashboard.</li>
+      </ol>
+    </div>
+
+    <h2 style="color: #fff; margin: 2rem 0 0.75rem;">Process Flows, Stakeholder Map &amp; KPI Visuals</h2>
+    <div class="diagrams">
+      <figure>
+        <img src="diagrams/cancellation_root_causes.png" alt="Order Cancellation Root Causes">
+        <figcaption>Baseline post-payment order cancellation root causes across QuickBite operations.</figcaption>
+      </figure>
+      <figure>
+        <img src="diagrams/stakeholder_map.png" alt="Stakeholder Power vs Interest Map">
+        <figcaption>Stakeholder power vs. interest matrix guiding communication and RACI governance.</figcaption>
+      </figure>
+      <figure>
+        <img src="diagrams/as_is_process_flow.png" alt="AS-IS Swimlane Process Flow">
+        <figcaption>AS-IS swimlane process flow highlighting handoff failures and cancellation triggers.</figcaption>
+      </figure>
+      <figure>
+        <img src="diagrams/to_be_process_flow.png" alt="TO-BE Swimlane Process Flow">
+        <figcaption>TO-BE swimlane process flow with SLA timers, cart recheck, and automated rider re-dispatch.</figcaption>
+      </figure>
+      <figure>
+        <img src="diagrams/cancellation_rate_roadmap.png" alt="Cancellation Rate KPI Glide Path">
+        <figcaption>Six-month phased rollout roadmap and KPI target glide path (11.0% to 7.5%).</figcaption>
+      </figure>
+    </div>
+
+    <footer>
+      <span>Built by Ansh Tayade | Business Analysis Portfolio</span>
+      <span>anshtayade132@gmail.com</span>
+    </footer>
+  </div>
+</body>
+</html>

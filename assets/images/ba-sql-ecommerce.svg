@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040714"/>
+      <stop offset="60%" stop-color="#09132c"/>
+      <stop offset="100%" stop-color="#03050b"/>
+    </linearGradient>
+    <linearGradient id="hdrBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="hdrAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <path d="M0 50 H800 M0 100 H800 M0 150 H800 M0 200 H800 M0 250 H800 M0 300 H800 M0 350 H800 M0 400 H800" stroke="rgba(56,189,248,0.04)" stroke-width="1"/>
+  <path d="M50 0 V450 M150 0 V450 M250 0 V450 M350 0 V450 M450 0 V450 M550 0 V450 M650 0 V450 M750 0 V450" stroke="rgba(56,189,248,0.04)" stroke-width="1"/>
+
+  <text x="52" y="54" fill="#fbbf24" font-family="'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="2">SHOPKART ANALYTICS // 18 SQL BUSINESS QUERIES</text>
+  <text x="52" y="84" fill="#ffffff" font-family="sans-serif" font-size="24" font-weight="bold">E-Commerce SQL Case Study</text>
+
+  <!-- Schema Boxes -->
+  <g transform="translate(52, 110)">
+    <rect width="205" height="145" rx="8" fill="#0b1329" stroke="rgba(56,189,248,0.5)" stroke-width="1.5"/>
+    <rect width="205" height="30" rx="8" fill="url(#hdrBlue)"/>
+    <text x="12" y="20" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">CUSTOMERS (6,000)</text>
+    <text x="14" y="52" fill="#38bdf8" font-family="'Courier New', monospace" font-size="11">PK customer_id</text>
+    <text x="14" y="74" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="11">   signup_date</text>
+    <text x="14" y="96" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="11">   city</text>
+    <text x="14" y="118" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="11">   acquisition_channel</text>
+  </g>
+
+  <path d="M257 175 H297" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <g transform="translate(297, 110)">
+    <rect width="205" height="145" rx="8" fill="#0b1329" stroke="rgba(251,191,36,0.5)" stroke-width="1.5"/>
+    <rect width="205" height="30" rx="8" fill="url(#hdrAmber)"/>
+    <text x="12" y="20" fill="#04101d" font-family="sans-serif" font-size="12" font-weight="bold">ORDERS (7,749)</text>
+    <text x="14" y="52" fill="#fbbf24" font-family="'Courier New', monospace" font-size="11">PK order_id</text>
+    <text x="14" y="74" fill="#38bdf8" font-family="'Courier New', monospace" font-size="11">FK customer_id</text>
+    <text x="14" y="96" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="11">   order_date</text>
+    <text x="14" y="118" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="11">   status / payment</text>
+  </g>
+
+  <path d="M502 175 H542" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <g transform="translate(542, 110)">
+    <rect width="205" height="145" rx="8" fill="#0b1329" stroke="rgba(52,211,153,0.5)" stroke-width="1.5"/>
+    <rect width="205" height="30" rx="8" fill="#10b981"/>
+    <text x="12" y="20" fill="#04101d" font-family="sans-serif" font-size="12" font-weight="bold">ITEMS &amp; RETURNS</text>
+    <text x="14" y="52" fill="#34d399" font-family="'Courier New', monospace" font-size="11">13,443 order_items</text>
+    <text x="14" y="74" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="11">886 returns</text>
+    <text x="14" y="96" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="11">60 products</text>
+    <text x="14" y="118" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="11">120 spend_months</text>
+  </g>
+
+  <!-- SQL Terminal -->
+  <g transform="translate(52, 278)">
+    <rect width="695" height="126" rx="10" fill="#030712" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    <circle cx="18" cy="18" r="4.5" fill="#ef4444"/>
+    <circle cx="33" cy="18" r="4.5" fill="#f59e0b"/>
+    <circle cx="48" cy="18" r="4.5" fill="#10b981"/>
+    <text x="68" y="22" fill="#64748b" font-family="'Courier New', monospace" font-size="11">sqlite3 data/shopkart.db &lt; queries/15_rfm_segmentation.sql</text>
+    <text x="18" y="50" fill="#38bdf8" font-family="'Courier New', monospace" font-size="12">WITH</text>
+    <text x="58" y="50" fill="#e2e8f0" font-family="'Courier New', monospace" font-size="12">rfm_scores AS (SELECT customer_id, NTILE(5) OVER (ORDER BY monetary) AS m_score ...)</text>
+    <text x="18" y="74" fill="#fbbf24" font-family="'Courier New', monospace" font-size="12">SELECT</text>
+    <text x="72" y="74" fill="#e2e8f0" font-family="'Courier New', monospace" font-size="12">segment, COUNT(*) AS customers, ROUND(SUM(revenue), 2) AS total_revenue</text>
+    <text x="18" y="98" fill="#34d399" font-family="'Courier New', monospace" font-size="12">-- Cohorts | Pareto Deciles | CAC &amp; ROAS | Market Basket Lift | Win-Back List</text>
+  </g>
+</svg>

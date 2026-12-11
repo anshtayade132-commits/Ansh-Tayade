@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="60%" stop-color="#0b1229"/>
+      <stop offset="100%" stop-color="#03050d"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <path d="M0 50 H800 M0 100 H800 M0 150 H800 M0 200 H800 M0 250 H800 M0 300 H800 M0 350 H800 M0 400 H800" stroke="rgba(56,189,248,0.05)" stroke-width="1"/>
+  <path d="M50 0 V450 M150 0 V450 M250 0 V450 M350 0 V450 M450 0 V450 M550 0 V450 M650 0 V450 M750 0 V450" stroke="rgba(56,189,248,0.05)" stroke-width="1"/>
+
+  <text x="56" y="64" fill="#38bdf8" font-family="'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="2">QUICKBITE OPERATIONS // BUSINESS CASE &amp; BRD</text>
+  <text x="56" y="96" fill="#ffffff" font-family="sans-serif" font-size="24" font-weight="bold">Order Cancellation Reduction Strategy</text>
+
+  <!-- KPI Cards -->
+  <g transform="translate(56, 125)">
+    <rect width="215" height="96" rx="10" fill="#0d1630" stroke="rgba(244,63,94,0.45)" stroke-width="1.5"/>
+    <text x="18" y="30" fill="#94a3b8" font-family="'Courier New', monospace" font-size="11">BASELINE CANCELLATIONS</text>
+    <text x="18" y="64" fill="#fb7185" font-family="sans-serif" font-size="28" font-weight="bold">11.0%</text>
+    <text x="115" y="62" fill="#cbd5e1" font-family="sans-serif" font-size="12">~55k orders/mo</text>
+  </g>
+  <g transform="translate(292, 125)">
+    <rect width="215" height="96" rx="10" fill="#0d1630" stroke="rgba(52,211,153,0.5)" stroke-width="1.5"/>
+    <text x="18" y="30" fill="#94a3b8" font-family="'Courier New', monospace" font-size="11">6-MONTH TARGET</text>
+    <text x="18" y="64" fill="#34d399" font-family="sans-serif" font-size="28" font-weight="bold">7.5%</text>
+    <text x="102" y="62" fill="#cbd5e1" font-family="sans-serif" font-size="12">INR 26.75M/yr</text>
+  </g>
+  <g transform="translate(528, 125)">
+    <rect width="215" height="96" rx="10" fill="#0d1630" stroke="rgba(56,189,248,0.45)" stroke-width="1.5"/>
+    <text x="18" y="30" fill="#94a3b8" font-family="'Courier New', monospace" font-size="11">PAYBACK PERIOD</text>
+    <text x="18" y="64" fill="#38bdf8" font-family="sans-serif" font-size="28" font-weight="bold">~5 mo</text>
+    <text x="112" y="62" fill="#cbd5e1" font-family="sans-serif" font-size="12">INR 9M CapEx</text>
+  </g>
+
+  <!-- Process Flow Diagram Strip -->
+  <g transform="translate(56, 252)">
+    <rect width="687" height="142" rx="10" fill="#080f24" stroke="rgba(148,163,184,0.22)" stroke-width="1"/>
+    <text x="20" y="28" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="11">TO-BE SWIMLANE AUTOMATION FLOW</text>
+
+    <rect x="20" y="48" width="142" height="68" rx="8" fill="#111d3d" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="34" y="76" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">Cart Recheck</text>
+    <text x="34" y="96" fill="#94a3b8" font-family="sans-serif" font-size="11">Live menu sync</text>
+
+    <path d="M162 82 H188" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="188,77 196,82 188,87" fill="#38bdf8"/>
+
+    <rect x="196" y="48" width="142" height="68" rx="8" fill="#111d3d" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="210" y="76" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">90s Kitchen SLA</text>
+    <text x="210" y="96" fill="#94a3b8" font-family="sans-serif" font-size="11">Auto-escalation</text>
+
+    <path d="M338 82 H364" stroke="#34d399" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="364,77 372,82 364,87" fill="#34d399"/>
+
+    <rect x="372" y="48" width="142" height="68" rx="8" fill="#111d3d" stroke="#34d399" stroke-width="1.2"/>
+    <text x="386" y="76" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">Rider Pre-Assign</text>
+    <text x="386" y="96" fill="#94a3b8" font-family="sans-serif" font-size="11">Surge re-dispatch</text>
+
+    <path d="M514 82 H540" stroke="#34d399" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="540,77 548,82 540,87" fill="#34d399"/>
+
+    <rect x="548" y="48" width="120" height="68" rx="8" fill="url(#emeraldGrad)"/>
+    <text x="562" y="76" fill="#04101d" font-family="sans-serif" font-size="12" font-weight="bold">Dynamic ETA</text>
+    <text x="562" y="96" fill="#04101d" font-family="sans-serif" font-size="11">BRD + Stories</text>
+  </g>
+</svg>
