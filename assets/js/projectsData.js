@@ -85,7 +85,7 @@ const projectsData = [
     title: "Telecom Customer Churn Analysis",
     category: "ba",
     badge: "Predictive Analytics & Retention ROI",
-    description: "End-to-end telecom churn analysis quantifying $1.75M annual revenue at risk across 7,043 customers. Combines segment heatmaps, logistic regression (0.876 ROC-AUC), risk-tier scoring, and conservative financial ROI modelling for retention campaigns.",
+    description: "End-to-end telecom churn analysis quantifying ₹1.75M annual revenue at risk across 7,043 customers. Combines segment heatmaps, logistic regression (0.876 ROC-AUC), risk-tier scoring, and conservative financial ROI modelling for retention campaigns.",
     technologies: [
       { name: "Python", url: "https://www.python.org/" },
       { name: "pandas", url: "https://pandas.pydata.org/" },
@@ -95,7 +95,7 @@ const projectsData = [
     github: "https://github.com/anshtayade132-commits/customer-churn-analysis",
     liveUrl: "projects/customer-churn-analysis/",
     liveLabel: "Open Analysis Report",
-    image: "assets/images/ba-customer-churn.svg?v=2.4",
+    image: "assets/images/ba-customer-churn.svg?v=2.5",
     hasDemo: false,
     featured: true,
     highlights: [
